@@ -656,6 +656,13 @@ int lfs_file_rewind(lfs_t *lfs, lfs_file_t *file);
 // Returns the size of the file, or a negative error code on failure.
 lfs_soff_t lfs_file_size(lfs_t *lfs, lfs_file_t *file);
 
+// Get the absolute path of the open file.
+//
+// Returns the length of the path written to the path buffer (not including
+// the null terminator), or a negative error code on failure.
+lfs_ssize_t lfs_file_path(lfs_t *lfs, lfs_file_t *file,
+        char *path, lfs_size_t size);
+
 
 /// Directory operations ///
 
